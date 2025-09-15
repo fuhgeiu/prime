@@ -1,0 +1,1 @@
+rootProject.name = "oops_thats_just_prime"
